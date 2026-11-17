@@ -1,4 +1,4 @@
-// Leading Edge Torah — Full/Condensed edition toggle for Section IV.
+// Leading Edge Learning/Limmud Hub — Full/Condensed edition toggle for Section IV.
 (function () {
   var toggle = document.querySelector('.edition-toggle');
   if (!toggle) return;

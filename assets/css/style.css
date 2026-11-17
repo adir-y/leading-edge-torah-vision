@@ -1,4 +1,4 @@
-/* Leading Edge Torah & Vision — shared site styles */
+/* Leading Edge Learning/Limmud Hub & Vision — shared site styles */
 
 :root {
   --stone-light: #F5F2ED;
@@ -30,6 +30,7 @@ h1, h2, h3, h4 {
   font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   line-height: 1.25;
   font-weight: 700;
+  overflow-wrap: break-word;
 }
 
 a { color: var(--ink-med); }
@@ -199,6 +200,9 @@ img { max-width: 100%; }
   border-bottom: 3px solid var(--ochre);
   padding-bottom: 0.6rem;
   display: inline-block;
+  /* inline-block sizes to its longest token, so a long unbroken name would
+     otherwise push past the viewport instead of wrapping */
+  max-width: 100%;
 }
 
 .doc-header .subtitle {
@@ -536,4 +540,6 @@ table.data-table th {
 @media (max-width: 600px) {
   .toc ol { columns: 1; }
   .hero h1 { font-size: 1.8rem; }
+  .doc-header h1 { font-size: 1.6rem; overflow-wrap: anywhere; }
+  .site-nav a { overflow-wrap: anywhere; }
 }
